@@ -80,7 +80,7 @@
 **GenAI & Development Tools**
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=jupyter,fastapi,git,docker,vscode&perline=5" align="left" />
+  <img src="https://skillicons.dev/icons?i=fastapi,git,docker,vscode&perline=5" align="left" />
   <img src="https://streamlit.io/images/brand/streamlit-mark-color.svg" width="45" align="left" />
 </div>
 
